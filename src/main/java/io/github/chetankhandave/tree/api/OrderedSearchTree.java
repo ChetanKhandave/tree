@@ -1,2 +1,5 @@
 package io.github.chetankhandave.tree.api;
-public interface OrderedSearchTree<E> extends OrderedTree<E>, ComparatorAware<E> {}
+
+/** Combines ordered-search operations with access to their comparator. @param <E> value type */
+public interface OrderedSearchTree<E> extends OrderedTree<E>, ComparatorAware<E> {
+}
